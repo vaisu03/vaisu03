@@ -1,97 +1,123 @@
-# Hi, I'm Vaishnavi A 👋
+# 👋 Hey, I'm Vaishnavi A
 
-### MCA Graduate | Full Stack Developer | AI/ML & Data Engineering Enthusiast
+### Software Developer | AI/ML Enthusiast | Data Engineering Learner
 
-I am a Computer Science postgraduate passionate about building practical software applications, AI-powered solutions, and data-driven systems.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+real-world+software+solutions;Exploring+AI%2FML+and+Data+Engineering;Turning+ideas+into+working+applications" alt="Typing introduction" />
+</p>
 
-I enjoy transforming ideas into functional applications through software development, machine learning, database management, and modern web technologies.
-
-- 🎓 MCA Graduate – 2026
-- 💻 Interested in Software Engineering, Full Stack Development and AI/ML
-- 🤖 Experience in AI/ML and Web Development internships
-- 🚀 Currently building **MarineIQ – Maritime Intelligence AI**
-- 📚 Continuously learning software engineering and data engineering technologies
+<p align="center">
+  <a href="https://vaishnavi-angusamy11.vercel.app">Portfolio</a> •
+  <a href="https://linkedin.com/in/vaishnavi-angusamy-891869276">LinkedIn</a> •
+  <a href="mailto:vaish6819@gmail.com">Email</a>
+</p>
 
 ---
 
-## 🛠️ Technical Skills
+## 💫 About Me
 
-**Programming Languages**
-- Python
-- JavaScript
-- Java
-- SQL
-- PHP
+I'm an MCA graduate (2026) passionate about software engineering, intelligent applications, and data-driven technologies.
 
-**Frontend Development**
-- HTML5, CSS3
-- React.js
+- 💻 Interested in Software Development and Full Stack Engineering.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 📊 Interested in Data Engineering and analytics.
+- 🚀 Currently developing **MarineIQ – Maritime Intelligence AI**.
+- 🌱 Continuously improving my problem-solving and development skills.
 
-**Backend & Databases**
-- Node.js, Express.js
-- MySQL, MongoDB
+---
 
-**AI/ML & Data**
-- Python, Pandas
-- Scikit-learn
-- Machine Learning
-- Data Cleaning & Preprocessing
+## 🧰 Tech Stack
 
-**Tools**
-- Git & GitHub
-- VS Code
-- Google AI Studio
-- Firebase
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,php" alt="Programming languages" />
+</p>
+
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,typescript" alt="Frontend technologies" />
+</p>
+
+### Backend & Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase" alt="Backend and databases" />
+</p>
+
+### Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" alt="Development tools" />
+</p>
+
+### AI / ML & Data
+Python • Pandas • Scikit-learn • Data Cleaning • Machine Learning
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. MarineIQ – Maritime Intelligence AI
-An AI-powered maritime intelligence platform focused on maritime operations, data analytics, and intelligent decision support.
+### ⚓ MarineIQ — Maritime Intelligence AI
+An intelligent maritime application focused on maritime operations, data management, analytics, and AI-powered decision support.
 
-**Tech:** React, TypeScript, AI integrations, Firebase
+**Tech:** React, TypeScript, Firebase, AI integrations
 
-[View Repository](https://github.com/vaisu03/maritime-intelligence-ai)
+[Explore Repository](https://github.com/vaisu03/maritime-intelligence-ai)
 
-### 2. Heart Failure Prediction System
-A machine learning project focused on predicting heart failure outcomes using clinical data and classification algorithms.
+### 🧠 Heart Failure Prediction System
+A machine learning project exploring clinical data and classification models to predict heart failure outcomes.
 
 **Tech:** Python, Pandas, Scikit-learn, Machine Learning
 
-[View Repository](https://github.com/vaisu03/Heart_Failure)
-
-### 3. StudyMate – Smart Study Planner
-A web-based study planning application with task management, scheduling, productivity tracking, and interactive features.
+### 📚 StudyMate — Smart Study Planner
+A productivity application for organizing study schedules, tasks, and daily learning activities.
 
 **Tech:** HTML, CSS, JavaScript
 
-[View Repository](https://github.com/vaisu03/studyMate)
+[Explore Repository](https://github.com/vaisu03/studyMate)
 
-### 4. Trendify – E-commerce Application
-A MERN-stack e-commerce project demonstrating modern web application development.
+### 🛍️ Trendify — E-commerce Application
+A full-stack e-commerce project demonstrating modern web application development.
 
 **Tech:** MongoDB, Express.js, React, Node.js
 
-[View Repository](https://github.com/vaisu03/trendify)
+[Explore Repository](https://github.com/vaisu03/trendify)
 
 ---
 
-## 💼 Internship Experience
+## 💼 Experience
 
-- **Aadhavan Consultancy LLP** – AI Intern
-- **IBM SkillBuild** – Front-End Development Intern
-- **Zaalima Development** – Web Development Intern
-
----
-
-## 🌐 Connect With Me
-
-- **Portfolio:** https://vaishnavi-angusamy11.vercel.app
-- **LinkedIn:** https://linkedin.com/in/vaishnavi-angusamy-891869276
-- **GitHub:** https://github.com/vaisu03
-- **Email:** vaish6819@gmail.com
+- **Aadhavan Consultancy LLP** — AI Intern
+- **IBM SkillBuild** — Front-End Development Intern
+- **Zaalima Development** — Web Development Intern
 
 ---
 
-*Building, learning, and continuously improving through code.*
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=vaisu03&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaisu03&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=vaisu03&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://linkedin.com/in/vaishnavi-angusamy-891869276">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/vaisu03">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:vaish6819@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Building. Learning. Innovating. One commit at a time.</i>
+</p>
